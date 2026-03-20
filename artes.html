@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Galeria de Artistas</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: #111;
+            color: white;
+        }
+
+        /* --- Estilo Adicionado para o Título --- */
+        header h1 {
+            font-size: 80px;
+            letter-spacing: 2px;
+            text-shadow: 0 0 15px rgba(255, 255, 255, 0.3);
+
+            /* animação */
+            opacity: 0;
+            transform: translateY(30px);
+            animation: fadeUp 1.5s ease forwards;
+        }
+
+        @keyframes fadeUp {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        /* -------------------------------------- */
+
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: #000;
+            padding: 15px;
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            z-index: 1000;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        header {
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            text-align: center;
+            background: linear-gradient(black, #222);
+        }
+
+        section {
+            min-height: 100vh;
+            padding: 120px 10%;
+            display: flex;
+            flex-direction: column;
+            gap: 60px;
+        }
+
+        .obra {
+            display: flex;
+            gap: 40px;
+            align-items: center;
+            opacity: 0;
+            transform: translateY(80px);
+            transition: 1s;
+        }
+
+        .obra img {
+            width: 300px;
+            border-radius: 10px;
+        }
+
+        .texto {
+            max-width: 500px;
+        }
+
+        .texto h2 {
+            font-size: 28px;
+            margin-bottom: 10px;
+        }
+
+        .texto p {
+            margin-bottom: 8px;
+            line-height: 1.4;
+        }
+
+        .anita { background: #3b2e3a; }
+        .emanoel { background: #1f3b2e; }
+        .milhazes { background: #4a1f2e; }
+
+        .show {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        footer {
+            background: #000;
+            color: #aaa;
+            text-align: center;
+            padding: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <a href="#inicio">Início</a>
+        <a href="#anita">Anita Malfatti</a>
+        <a href="#emanoel">Emanoel Araújo</a>
+        <a href="#milhazes">Beatriz Milhazes</a>
+    </nav>
+
+    <header id="inicio">
+        <h1>Galeria Virtual</h1>
+        <p>Explore artistas brasileiros</p>
+    </header>
+
+    <section id="anita" class="anita">
+        <div class="obra">
+            <img src="estudanterussa.jpeg">
+            <div class="texto">
+                <h2>A Estudante Russa</h2>
+                <h3>Anita Malfatti</h3>
+                <p><b>Período:</b> 1915</p>
+                <p><b>Movimento artístico:</b> Expressionismo</p>
+                <p><b>Sobre a obra:</b> Retrato com forte carga emocional e traços marcantes.</p>
+                <p><b>Características:</b> Cores intensas, distorções e expressão subjetiva.</p>
+                <p><b>Tipo:</b> Figurativa</p>
+            </div>
+        </div>
+
+        <div class="obra">
+            <img src="ohomemdeamatelo.jpeg">
+            <div class="texto">
+                <h2>O Homem Amarelo</h2>
+                <h3>Anita Malfatti</h3>
+                <p><b>Período:</b> 1915-1916</p>
+                <p><b>Movimento artístico:</b> Modernismo</p>
+                <p><b>Sobre a obra:</b> Representação de figura humana com cores irreais.</p>
+                <p><b>Características:</b> Expressividade, uso ousado de cores e deformação.</p>
+                <p><b>Tipo:</b> Figurativa</p>
+            </div>
+        </div>
+
+        <div class="obra">
+            <img src="boba.jpeg">
+            <div class="texto">
+                <h2>A Boba</h2>
+                <h3>Anita Malfatti</h3>
+                <p><b>Período:</b> 1915-1916</p>
+                <p><b>Movimento artístico:</b> Expressionismo</p>
+                <p><b>Sobre a obra:</b> Retrato com foco na emoção e subjetividade.</p>
+                <p><b>Características:</b> Liberdade artística, distorção e cores fortes.</p>
+                <p><b>Tipo:</b> Figurativa</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="emanoel" class="emanoel">
+        <div class="obra">
+            <img src="esculturademadeira.jpg">
+            <div class="texto">
+                <h2>Escultura em Madeira</h2>
+                <h3>Emanoel Araújo</h3>
+                <p><b>Período:</b> Contemporâneo</p>
+                <p><b>Movimento artístico:</b> Arte Afro-Brasileira</p>
+                <p><b>Sobre a obra:</b> Escultura que valoriza raízes culturais africanas.</p>
+                <p><b>Características:</b> Formas geométricas, uso de madeira e simbolismo.</p>
+                <p><b>Tipo:</b> Abstrata</p>
+            </div>
+        </div>
+
+        <div class="obra">
+            <img src="geometrico.jpg">
+            <div class="texto">
+                <h2>Composição Geométrica</h2>
+                <h3>Emanoel Araújo</h3>
+                <p><b>Período:</b> Contemporâneo</p>
+                <p><b>Movimento artístico:</b> Construtivismo</p>
+                <p><b>Sobre a obra:</b> Organização de formas geométricas em equilíbrio.</p>
+                <p><b>Características:</b> Simetria, volume e estrutura.</p>
+                <p><b>Tipo:</b> Abstrata</p>
+            </div>
+        </div>
+
+        <div class="obra">
+            <img src="afro.jpeg">
+            <div class="texto">
+                <h2>Arte Afro</h2>
+                <h3>Emanoel Araújo</h3>
+                <p><b>Período:</b> Contemporâneo</p>
+                <p><b>Movimento artístico:</b> Afro-brasileiro</p>
+                <p><b>Sobre a obra:</b> Expressão da identidade cultural africana no Brasil.</p>
+                <p><b>Características:</b> Simbolismo, materiais naturais e identidade cultural.</p>
+                <p><b>Tipo:</b> Abstrata</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="milhazes" class="milhazes">
+        <div class="obra">
+            <img src="colorido.jpg">
+            <div class="texto">
+                <h2>Abstrato Colorido</h2>
+                <h3>Beatriz Milhazes</h3>
+                <p><b>Período:</b> Contemporâneo</p>
+                <p><b>Movimento artístico:</b>Arte contemporânea brasileira</p>
+                <p><b>Sobre a obra:</b> Explosão de cores e formas inspiradas na cultura brasileira.</p>
+                <p><b>Características:</b> Cores vibrantes, padrões e ritmo visual.</p>
+                <p><b>Tipo:</b> Abstrata</p>
+            </div>
+        </div>
+
+        <div class="obra">
+            <img src="ornamental.jpg">
+            <div class="texto">
+                <h2>Formas Ornamentais</h2>
+                <h3>Beatriz Milhazes</h3>
+                <p><b>Período:</b> Contemporâneo</p>
+                <p><b>Movimento artístico:</b>Arte contemporânea brasileira</p>
+                <p><b>Sobre a obra:</b> Composição decorativa com formas geométricas.</p>
+                <p><b>Características:</b> Ornamentação, cores intensas e repetição.</p>
+                <p><b>Tipo:</b> Abstrata</p>
+            </div>
+        </div>
+
+        <div class="obra">
+            <img src="tropical.jpg">
+            <div class="texto">
+                <h2>Composição Tropical</h2>
+                <h3>Beatriz Milhazes</h3>
+                <p><b>Período:</b> Contemporâneo</p>
+                <p><b>Movimento artístico:</b>Arte contemporânea brasileira</p>
+                <p><b>Sobre a obra:</b> Referência à cultura tropical e ao carnaval.</p>
+                <p><b>Características:</b> Ritmo visual, cores fortes e elementos culturais.</p>
+                <p><b>Tipo:</b> Abstrata</p>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        const obras = document.querySelectorAll(".obra")
+
+        function mostrarObras() {
+            const trigger = window.innerHeight * 0.85
+
+            obras.forEach(obra => {
+                const top = obra.getBoundingClientRect().top
+
+                if (top < trigger) {
+                    obra.classList.add("show")
+                }
+            })
+        }
+
+        window.addEventListener("scroll", mostrarObras)
+        mostrarObras()
+    </script>
+
+    <footer>
+        <p>Projeto de Galeria •</p>
+    </footer>
+
+</body>
+
+</html>
